@@ -9,6 +9,11 @@ Built for the Incubyte Staff Engineer (Ruby on Rails) assessment.
 **Live demo:** https://web-production-c94e95e4.up.railway.app (sign-in credentials are shared with the recruiter
 separately; the data is the generated seed, not real people).
 
+**Demo video** (three parts):
+1. [Intro, sign-in and the employee list](https://www.loom.com/share/6b21e25b1fd24c8986caab7889a1ec86)
+2. [Salary insights](https://www.loom.com/share/16c78e4d96bc488d8d9c19eecd7b36df)
+3. [Engineering and wrap-up](https://www.loom.com/share/a232f13f52c3447692f59f3b2812e631)
+
 ## Features
 - **Sign-in** for the HR Manager (bearer-token sessions; only the `hr_manager` role gets in).
 - **Employees:** paginated list with search (name or email), filters (country, department, job title), sorting,
