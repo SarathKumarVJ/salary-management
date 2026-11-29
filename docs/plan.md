@@ -17,7 +17,7 @@ and, ideally, one commit. TDD throughout.
 | Incremental commits | On track |
 | Artifacts: prompts, trade-offs, performance notes, diagrams | Folders exist, empty |
 
-**Status at submission:** slices 0–13 and the slice 14 docs are done; the demo video is recorded last. The app is
+**Status at submission:** all slices (0–14) are done, including the demo video (linked in the README). The app is
 deployed (Railway + Aiven MySQL), seeded with 10,000 employees, covered by RSpec and Vitest in CI, and documented in
 the README, `docs/design.md` and `docs/ai-prompts/`. The table above is kept as it was at the start, for history.
 
@@ -65,7 +65,7 @@ the README, `docs/design.md` and `docs/ai-prompts/`. The table above is kept as 
 | 11 | Insights page ✅ | Grouped stats table (country / job title / department, country filter), headcount summary line (instead of cards, which would repeat the table), one chart without a library, tests | 3h |
 | 12 | Local end-to-end ✅ | Fresh clone → `bin/setup`, seed, sign in, every flow by hand; fix gaps; README setup verified | 0.5h |
 | 13 | Deploy ✅ | Railway (API + SPA) + Aiven MySQL: env vars, prod seed, smoke test | 2–3h |
-| 14 | Submission (docs ✅, video pending) | README (setup, decisions, trade-offs, performance), AI prompt log, demo video | 2h |
+| 14 | Submission ✅ | README (setup, decisions, trade-offs, performance), AI prompt log, demo video | 2h |
 | | **Total** | | **≈ 31–32h (~4 focused days, 4.5 with buffer)** |
 
 ## 5. Risks and cut order
